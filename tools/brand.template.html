@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SlitArt 视觉识别规范 · Visual Identity v1.0</title>
+<meta name="description" content="SlitArt 品牌视觉识别系统：品牌核心、标志、色彩、字体、图形语言、动效、应用与语气。">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/brand.css">
+<script>document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('slitart-vi-theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+</head>
+<body class="vi-body">
+
+<!-- shared gradient defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="g-prism-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC24D"/><stop offset=".5" stop-color="#FF3B1F"/><stop offset="1" stop-color="#8B5CFF"/></linearGradient>
+  <linearGradient id="g-prism-h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF3B1F"/><stop offset=".28" stop-color="#FFB224"/><stop offset=".54" stop-color="#33E6C8"/><stop offset=".78" stop-color="#4C7DFF"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+</defs></svg>
+
+<div class="vi">
+
+  <!-- ======================= RAIL ======================= -->
+  <aside class="rail">
+    <div class="rail__top">
+      <div class="rail__brand"><span class="wi" aria-hidden="true">SL<i>I</i>TART</span><span class="rail__tag">VI</span></div>
+      <button class="rail__theme" id="viTheme" type="button" aria-label="切换明暗主题" title="切换墨 / 纸"><span class="dot"></span><span id="viThemeLabel">INK</span></button>
+    </div>
+    <nav class="rail__nav" aria-label="规范目录">
+      <a href="#cover"><i>—</i><span>封面</span><em>COVER</em></a>
+      <a href="#core"><i>01</i><span>品牌核心</span><em>CORE</em></a>
+      <a href="#logo"><i>02</i><span>标志</span><em>LOGO</em></a>
+      <a href="#color"><i>03</i><span>色彩</span><em>COLOR</em></a>
+      <a href="#type"><i>04</i><span>字体</span><em>TYPE</em></a>
+      <a href="#graphic"><i>05</i><span>图形语言</span><em>GRAPHIC</em></a>
+      <a href="#motion"><i>06</i><span>动效</span><em>MOTION</em></a>
+      <a href="#apply"><i>07</i><span>应用</span><em>APPLY</em></a>
+      <a href="#voice"><i>08</i><span>语气</span><em>VOICE</em></a>
+      <a href="#assets"><i>09</i><span>资产</span><em>ASSETS</em></a>
+    </nav>
+    <div class="rail__foot">
+      <span class="mono">SLITART VISUAL IDENTITY</span>
+      <span class="mono">V1.0 — 2026.12</span>
+      <a class="mono" href="index.html">← 返回网站</a>
+    </div>
+  </aside>
+
+  <!-- ======================= DOC ======================= -->
+  <main class="doc">
+
+    <!-- ============ COVER ============ -->
+    <section class="cover" id="cover">
+      <div class="cover__slit" aria-hidden="true"></div>
+      <div class="cover__meta mono">
+        <span>SLITART / 视觉识别规范</span>
+        <span>VISUAL IDENTITY SYSTEM</span>
+        <span>V1.0 — 2026.12</span>
+      </div>
+      <div class="cover__center">
+        <div class="cover__kicker mono"><span class="dot"></span> BRAND BOOK / 品牌手册</div>
+        <h1 class="cover__title">一条缝，<br>一个<em>尺度</em>。</h1>
+      </div>
+      <div class="cover__bottom">
+        <div class="cover__wm">{{WM_LIGHT}}</div>
+        <div class="cover__claim">
+          <p class="mono">A SLIT INTO ANOTHER SCALE</p>
+          <p>在一条缝里，看见另一个尺度。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 CORE ============ -->
+    <section class="sec" id="core">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>01</b><span>品牌核心 / BRAND CORE</span></div>
+        <h2>缝，是一种<em>切换尺度</em>的方法。</h2>
+        <p class="sec__lead">SlitArt 是一个以「缝」为方法的数字艺术品牌。我们不生产更多的内容，我们改变观看的刻度——让时间被拉开，让人群被叠成点，让数字空间可以被走进。</p>
+      </header>
+
+      <div class="grid3 core-cards">
+        <div class="card">
+          <div class="card__k mono">命名 / NAME</div>
+          <h3>Slit</h3>
+          <p>狭缝、切口、扫描缝。取自 slit-scan 摄影：一条缝在一次曝光里扫过时间，把先后发生的事压进同一张画面。中文语境直呼 SlitArt，不做音译；释义用「狭缝」。</p>
+        </div>
+        <div class="card">
+          <div class="card__k mono">主张 / CLAIM</div>
+          <h3>在一条缝里，<br>看见另一个尺度。</h3>
+          <p class="serif">A slit into another scale.</p>
+          <p>中文用于叙述与陈述，英文全小写句用于标题与落款，作为副标出现，不单独放大使用。</p>
+        </div>
+        <div class="card">
+          <div class="card__k mono">个性 / CHARACTER</div>
+          <h3>克制、精确、好奇。</h3>
+          <p>像实验室，也像展厅：先给出一个可以被操作的作品，再给一句判断。不解释太多，不煽情，不堆术语。对技术诚实，对观众平视。</p>
+        </div>
+      </div>
+
+      <div class="sub-head"><span class="mono">三个命题 / THREE PROPOSITIONS</span></div>
+      <div class="props3">
+        <div class="prop">
+          <div class="prop__top mono"><span>P—01</span><span>TIME</span></div>
+          <div class="prop__art">
+            <svg viewBox="0 0 240 92" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-opacity=".25"><path d="M8 76H226"/><path d="M20 76v4M44 76v4M68 76v4M92 76v4M116 76v4M140 76v4M164 76v4M188 76v4M212 76v4"/></g><path d="M14 72Q120-10 226 72" stroke="#FFB224" stroke-width="1.3" stroke-dasharray="2 5" stroke-linecap="round"/><rect x="80" y="4" width="14" height="84" fill="#FF3B1F" opacity=".12"/><path d="M87 6V88" stroke="#FF3B1F" stroke-width="1.6"/><circle cx="87" cy="44" r="5" fill="#FF3B1F"/></svg>
+          </div>
+          <h3>时间维度的超级缩放</h3>
+          <p>把一秒钟拉成一张图，把一百年压成一帧。横轴是时间，纵轴是空间；缩放的对象不是画面，而是刻度本身。</p>
+        </div>
+        <div class="prop">
+          <div class="prop__top mono"><span>P—02</span><span>CROWD</span></div>
+          <div class="prop__art">
+            <svg viewBox="0 0 240 92" fill="none" aria-hidden="true"><circle cx="18" cy="46" r="9" stroke="#FF3B1F" stroke-opacity=".85"/><circle cx="18" cy="46" r="3.2" fill="#F2EFE8"/><g fill="#F2EFE8"><circle cx="56" cy="38" r="1.9" fill-opacity=".9"/><circle cx="66" cy="38" r="1.9" fill-opacity=".5"/><circle cx="76" cy="38" r="1.9" fill-opacity=".8"/><circle cx="56" cy="48" r="1.9" fill-opacity=".45"/><circle cx="66" cy="48" r="1.9" fill-opacity=".95"/><circle cx="76" cy="48" r="1.9" fill-opacity=".65"/><circle cx="56" cy="58" r="1.9" fill-opacity=".7"/><circle cx="66" cy="58" r="1.9" fill-opacity=".4"/><circle cx="76" cy="58" r="1.9" fill-opacity=".85"/></g><g fill="#F2EFE8"><circle cx="102" cy="28" r="1.5" fill-opacity=".7"/><circle cx="110" cy="28" r="1.5" fill-opacity=".4"/><circle cx="118" cy="28" r="1.5" fill-opacity=".9"/><circle cx="126" cy="28" r="1.5" fill-opacity=".55"/><circle cx="102" cy="36" r="1.5" fill-opacity=".5"/><circle cx="110" cy="36" r="1.5" fill-opacity=".95"/><circle cx="118" cy="36" r="1.5" fill-opacity=".45"/><circle cx="126" cy="36" r="1.5" fill-opacity=".75"/><circle cx="102" cy="44" r="1.5" fill="#33E6C8" fill-opacity=".8"/><circle cx="110" cy="44" r="1.5" fill-opacity=".6"/><circle cx="118" cy="44" r="1.5" fill-opacity=".85"/><circle cx="126" cy="44" r="1.5" fill-opacity=".5"/><circle cx="102" cy="52" r="1.5" fill-opacity=".85"/><circle cx="110" cy="52" r="1.5" fill-opacity=".45"/><circle cx="118" cy="52" r="1.5" fill-opacity=".7"/><circle cx="126" cy="52" r="1.5" fill-opacity=".95"/><circle cx="102" cy="60" r="1.5" fill-opacity=".5"/><circle cx="110" cy="60" r="1.5" fill-opacity=".8"/><circle cx="118" cy="60" r="1.5" fill-opacity=".45"/><circle cx="126" cy="60" r="1.5" fill-opacity=".7"/></g><g fill="#F2EFE8"><circle cx="156" cy="24" r="1.25" fill-opacity=".8"/><circle cx="163" cy="24" r="1.25" fill-opacity=".45"/><circle cx="170" cy="24" r="1.25" fill-opacity=".7"/><circle cx="177" cy="24" r="1.25" fill-opacity=".55"/><circle cx="156" cy="31" r="1.25" fill-opacity=".5"/><circle cx="163" cy="31" r="1.25" fill-opacity=".9"/><circle cx="170" cy="31" r="1.25" fill-opacity=".4"/><circle cx="177" cy="31" r="1.25" fill-opacity=".75"/><circle cx="156" cy="38" r="1.25" fill-opacity=".7"/><circle cx="163" cy="38" r="1.25" fill-opacity=".4"/><circle cx="170" cy="38" r="1.25" fill-opacity=".85"/><circle cx="177" cy="38" r="1.25" fill="#FF3B1F" fill-opacity=".95"/><circle cx="156" cy="45" r="1.25" fill-opacity=".85"/><circle cx="163" cy="45" r="1.25" fill-opacity=".6"/><circle cx="170" cy="45" r="1.25" fill-opacity=".4"/><circle cx="177" cy="45" r="1.25" fill-opacity=".7"/><circle cx="156" cy="52" r="1.25" fill-opacity=".45"/><circle cx="163" cy="52" r="1.25" fill-opacity=".75"/><circle cx="170" cy="52" r="1.25" fill-opacity=".55"/><circle cx="177" cy="52" r="1.25" fill-opacity=".9"/><circle cx="156" cy="59" r="1.25" fill-opacity=".8"/><circle cx="163" cy="59" r="1.25" fill-opacity=".5"/><circle cx="170" cy="59" r="1.25" fill-opacity=".7"/><circle cx="177" cy="59" r="1.25" fill-opacity=".4"/><circle cx="156" cy="66" r="1.25" fill-opacity=".55"/><circle cx="163" cy="66" r="1.25" fill-opacity=".85"/><circle cx="170" cy="66" r="1.25" fill-opacity=".45"/><circle cx="177" cy="66" r="1.25" fill-opacity=".7"/></g><g fill="currentColor" fill-opacity=".4"><path d="M38 46l6-4v8l-6-4Z"/><path d="M88 46l6-4v8l-6-4Z"/><path d="M140 46l6-4v8l-6-4Z"/><path d="M192 46l6-4v8l-6-4Z"/></g><rect x="204" y="18" width="2" height="58" fill="url(#g-prism-v)" opacity=".9"/></svg>
+          </div>
+          <h3>数量维度的超级缩放</h3>
+          <p>从一个人拉远到十万人。数量改变之后，「我」变成了分布，而每一个点仍然是一个人。</p>
+        </div>
+        <div class="prop">
+          <div class="prop__top mono"><span>P—03</span><span>BELONGING</span></div>
+          <div class="prop__art">
+            <svg viewBox="0 0 240 92" fill="none" aria-hidden="true"><rect x="186" y="4" width="24" height="84" fill="url(#g-prism-v)" opacity=".16"/><rect x="197" y="6" width="2" height="80" fill="url(#g-prism-v)"/><g stroke="#FFB224" stroke-opacity=".4" stroke-width=".8"><path d="M20 22Q110 10 197 34"/><path d="M44 60Q120 78 197 52"/><path d="M80 16Q140 26 197 22"/><path d="M12 70Q100 84 197 70"/><path d="M120 74Q160 82 197 60"/></g><g fill="#FFB224"><circle cx="20" cy="22" r="2.4"/><circle cx="44" cy="60" r="2"/><circle cx="80" cy="16" r="2.6"/><circle cx="12" cy="70" r="1.8"/><circle cx="120" cy="74" r="2.2"/></g><g fill="#F2EFE8" fill-opacity=".7"><circle cx="34" cy="40" r="1.6"/><circle cx="62" cy="30" r="1.4"/><circle cx="70" cy="70" r="1.6"/><circle cx="100" cy="46" r="1.4"/><circle cx="108" cy="28" r="1.8"/><circle cx="134" cy="56" r="1.5"/><circle cx="150" cy="34" r="1.7"/><circle cx="152" cy="70" r="1.3"/><circle cx="92" cy="62" r="1.3"/><circle cx="54" cy="52" r="1.3"/></g><g fill="#FFF3DC"><circle cx="198" cy="18" r="2"/><circle cx="198" cy="34" r="2"/><circle cx="198" cy="46" r="2"/><circle cx="198" cy="60" r="2"/><circle cx="198" cy="74" r="2"/></g></svg>
+          </div>
+          <h3>归属感与空间融入</h3>
+          <p>光点走进一条发光的缝，成为它的一部分。归属不是被安排的位置，而是慢慢融入空间本身。</p>
+        </div>
+      </div>
+
+      <div class="quote-band">
+        <p class="mono">POSITION / 立场</p>
+        <blockquote>数字世界不缺内容，缺的是<em>切换尺度</em>的那条缝。</blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 LOGO ============ -->
+    <section class="sec" id="logo">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>02</b><span>标志 / LOGO</span></div>
+        <h2>字母 I 就是那条<em>缝</em>。</h2>
+        <p class="sec__lead">主标志由字标 SLITART 与一条信号红的竖缝组成：缝取代字母 I，并在字高上下各探出一点，像光从字的背后漏出来。它是唯一的永久主标志，不与其他图形再组合。</p>
+      </header>
+
+      <div class="logo-stage">
+        <div class="logo-stage__label mono">PRIMARY / 主标志 · 墨底纸字</div>
+        <div class="logo-stage__wm">{{WM_LIGHT}}</div>
+      </div>
+      <div class="logo-stage logo-stage--paper">
+        <div class="logo-stage__label mono">REVERSED / 纸底墨字</div>
+        <div class="logo-stage__wm">{{WM_DARK}}</div>
+      </div>
+
+      <div class="sub-head"><span class="mono">构造 / CONSTRUCTION</span><span class="mono dim">建在 1000 单位字身 · 大写高 700 · 字距 −22</span></div>
+      <div class="construct">
+        {{WM_CONSTRUCT}}
+      </div>
+      <div class="spec-list">
+        <div><span class="mono">字标</span><p>Space Grotesk Bold，字距 −0.022 em；字母 I 整字移除，由缝替代。</p></div>
+        <div><span class="mono">缝 width</span><p><b>x = 92 单位</b>（约字身高 0.13），与字标同高对齐于大写线与基线之间。</p></div>
+        <div><span class="mono">缝 ratio</span><p>宽高比恒定 <b>1 : 8</b>。上下各超出字身 <b>18 单位</b>（0.18x），只在字形上下各冒一点头。</p></div>
+        <div><span class="mono">安全空间</span><p>四周保留至少 <b>2x</b>（两个缝宽）的净空；净空内不放文字、图片、描边或其他符号。</p></div>
+      </div>
+
+      <div class="grid2 gap-l">
+        <div class="panel">
+          <div class="panel__k mono">符号 / THE MARK</div>
+          <div class="mark-row">
+            <div class="mark-tile mark-tile--xl">{{MARK}}</div>
+            <div class="mark-sizes">
+              <div class="mark-tile mark-tile--m">{{MARK}}</div>
+              <div class="mark-tile mark-tile--s">{{MARK}}</div>
+              <div class="mark-tile mark-tile--xs">{{MARK}}</div>
+            </div>
+          </div>
+          <p class="panel__p">符号是「墨色方牌 + 一条色散缝」，缝同样保持 1 : 8。用于头像、应用图标、favicon、水印与任何字标放不下的正方形场景。小于 24px 时只保留红色缝，可去掉光晕。</p>
+        </div>
+        <div class="panel">
+          <div class="panel__k mono">颜色版本 / VERSIONS</div>
+          <div class="ver-grid">
+            <div class="ver ver--ink"><span class="wi sm">SL<i>I</i>TART</span><i class="mono">A · 墨底</i></div>
+            <div class="ver ver--paper"><span class="wi sm ink">SL<i>I</i>TART</span><i class="mono">B · 纸底</i></div>
+            <div class="ver ver--mono"><span class="wi sm paper slit-mono">SL<i>I</i>TART</span><i class="mono">C · 单色</i></div>
+            <div class="ver ver--prism"><span class="wi sm paper slit-prism">SL<i>I</i>TART</span><i class="mono">D · 色散（仅大尺寸）</i></div>
+          </div>
+          <p class="panel__p">A / B 为标准版本；C 用于单色印刷、压印、雕刻；D 仅用于 ≥ 240px 的封面、主视觉与视频片头，每版面最多出现一次。</p>
+        </div>
+      </div>
+
+      <div class="sub-head"><span class="mono">禁止 / MISUSE</span><span class="mono dim">以下用法一律不允许</span></div>
+      <div class="misuse-grid">
+        <div class="mis"><div class="mis__demo mis--stretch">{{WM_WHITE}}</div><span class="mono">✗ 拉伸或压扁</span></div>
+        <div class="mis"><div class="mis__demo mis--outline">{{WM_WHITE}}</div><span class="mono">✗ 描边、阴影、发光</span></div>
+        <div class="mis"><div class="mis__demo mis--tint">{{WM_WHITE}}</div><span class="mono">✗ 更换品牌色</span></div>
+        <div class="mis"><div class="mis__demo mis--crowd">{{WM_WHITE}}<span class="mis__note">照片 / 杂乱背景上直接使用</span></div><span class="mono">✗ 不干净背景上无衬底</span></div>
+        <div class="mis"><div class="mis__demo mis--gap">{{WM_WHITE}}</div><span class="mono">✗ 去掉缝、把 I 留空</span></div>
+        <div class="mis"><div class="mis__demo mis--rotate">{{WM_WHITE}}</div><span class="mono">✗ 旋转、倾斜</span></div>
+      </div>
+    </section>
+
+    <!-- ============ 03 COLOR ============ -->
+    <section class="sec" id="color">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>03</b><span>色彩 / COLOR</span></div>
+        <h2>墨是空间，纸是记录，<em>红是缝</em>。</h2>
+        <p class="sec__lead">品牌以暗色为先：数字空间是墨色的，作品在其中发光。纸色只用于阅读与记录；信号红只属于「缝」与需要被看见的交互；色散不是颜色，是光。</p>
+      </header>
+
+      <div class="swatches">
+        <div class="sw sw--big">
+          <div class="sw__chip" style="background:#0B0B0D"><span class="mono">A</span></div>
+          <div class="sw__meta"><h3>墨 <em>Ink</em></h3><code>#0B0B0D</code><p>主背景、空间、默认底色。占比约 70%。</p></div>
+        </div>
+        <div class="sw sw--big">
+          <div class="sw__chip" style="background:#EFEBE2"><span class="mono">B</span></div>
+          <div class="sw__meta"><h3>纸 <em>Paper</em></h3><code>#EFEBE2</code><p>正文与记录：浅色模式、印刷、纸本文档。占比约 20%。</p></div>
+        </div>
+        <div class="sw sw--big">
+          <div class="sw__chip" style="background:#FF3B1F"><span class="mono">C</span></div>
+          <div class="sw__meta"><h3>信号红 <em>Signal Red</em></h3><code>#FF3B1F</code><p>缝、当前状态、可点击。每屏的「第一眼」只能给它一次。占比 ≤ 7%。</p></div>
+        </div>
+      </div>
+
+      <div class="color-cols">
+        <div>
+          <div class="sub-head sub-head--tight"><span class="mono">辅助中性 / NEUTRALS</span></div>
+          <div class="neutrals">
+            <div class="nt"><i style="background:#17171B"></i><span class="mono">GRAPHITE</span><code>#17171B</code></div>
+            <div class="nt"><i style="background:#8A8A8F"></i><span class="mono">ASH</span><code>#8A8A8F</code></div>
+            <div class="nt nt--line"><i></i><span class="mono">HAIRLINE</span><code>FG / 15%</code></div>
+            <div class="nt nt--line2"><i></i><span class="mono">HAIRLINE 2</span><code>FG / 8%</code></div>
+          </div>
+          <div class="sub-head sub-head--tight"><span class="mono">色散 / PRISM — 只以「光」的形态出现</span></div>
+          <div class="prism-bar"></div>
+          <div class="prism-stops mono"><span>#FF3B1F</span><span>#FFB224</span><span>#33E6C8</span><span>#4C7DFF</span><span>#A855F7</span></div>
+          <p class="note">规则：色散只能出现在①一条缝的内部 ②一道扫描线 ③光点的拖尾 ④实时影像的边缘渗色。不得作为面板填充、按钮背景或文字渐变；不得与信号红争夺「第一眼」。</p>
+        </div>
+        <div>
+          <div class="sub-head sub-head--tight"><span class="mono">比例 / RATIO</span></div>
+          <div class="ratio">
+            <div style="flex:70;background:#0B0B0D;color:#EFEBE2">墨 70</div>
+            <div style="flex:20;background:#EFEBE2;color:#0B0B0D">纸 20</div>
+            <div style="flex:7;background:#FF3B1F;color:#0B0B0D">红 7</div>
+            <div style="flex:3;background:linear-gradient(90deg,#FFB224,#FF3B1F,#8B5CFF)"></div>
+          </div>
+          <div class="ratio-legend mono"><span><i style="background:#0B0B0D"></i>墨 70%</span><span><i style="background:#EFEBE2"></i>纸 20%</span><span><i style="background:#FF3B1F"></i>红 7%</span><span><i style="background:linear-gradient(90deg,#FFB224,#FF3B1F,#8B5CFF)"></i>光 3%</span></div>
+          <div class="sub-head sub-head--tight"><span class="mono">无障碍 / ACCESS</span></div>
+          <ul class="ticks">
+            <li><b>正文</b> 对比度 ≥ 4.5 : 1。暗色下正文用纸色，不用灰；灰色只给次要信息。</li>
+            <li><b>信号红</b> 在墨底上对比约 5.3 : 1，可作大字与图形；小字改用提亮的 <code>#FF5A3D</code>（暗）/ <code>#CF2B0E</code>（亮）。</li>
+            <li><b>红底按钮</b> 上只用墨色文字 <code>#0B0B0D</code>，不用白字。</li>
+            <li><b>不单靠颜色</b> 传达状态：当前项另加下划线或小方块标记。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 TYPE ============ -->
+    <section class="sec" id="type">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>04</b><span>字体 / TYPOGRAPHY</span></div>
+        <h2>三副声音：展示、<em>仪表</em>、旁白。</h2>
+        <p class="sec__lead">全部为开源字体（SIL OFL），随站点自托管。Space Grotesk 负责说话，JetBrains Mono 负责读数与标签，Instrument Serif Italic 只负责一句里的那几个词。</p>
+      </header>
+
+      <div class="type-cards">
+        <div class="type-card">
+          <div class="type-card__k mono">展示与界面 / DISPLAY &amp; UI</div>
+          <div class="type-card__sample sg">Space Grotesk</div>
+          <div class="type-card__meta"><span class="mono">300 — 700 · VARIABLE</span><code>"Space Grotesk"</code></div>
+          <p>标题、正文、按钮。标题字重 600，字距 −0.03em，行高 0.98–1.1；正文 400，行高 1.65–1.85。</p>
+        </div>
+        <div class="type-card">
+          <div class="type-card__k mono">数据与标签 / DATA &amp; LABEL</div>
+          <div class="type-card__sample jb">W—001 / 0.500<br>SCAN 42.6s</div>
+          <div class="type-card__meta"><span class="mono">100 — 800 · VARIABLE</span><code>"JetBrains Mono"</code></div>
+          <p>编号、眉标、读数、坐标、按钮文字。全大写 + 字距 0.14–0.16em；数字用等宽，读数不做比例校正之外的修饰。</p>
+        </div>
+        <div class="type-card">
+          <div class="type-card__k mono">旁白 / ACCENT</div>
+          <div class="type-card__sample is">another scale</div>
+          <div class="type-card__meta"><span class="mono">400 ITALIC</span><code>"Instrument Serif"</code></div>
+          <p>仅用于英文短句里 1–3 个词的强调，或作品英文名。字号约为同行的 1.08–1.2 倍，不用于正文与按钮。</p>
+        </div>
+      </div>
+
+      <div class="sub-head"><span class="mono">中文搭配 / CJK</span></div>
+      <div class="cjk">
+        <div class="cjk__sample"><span class="zh-title">把「缝」当作方法，重看数字世界。</span><span class="mono dim">标题 · 600 · 字距 +0.01em · 行高 1.08</span></div>
+        <div class="cjk__sample"><span class="zh-body">SlitArt 用「缝」做方法：把时间拉开，把人群叠成点，把数字空间留给每一个到来的人。</span><span class="mono dim">正文 · 400 · 行高 1.85 · 中英文间留一个半角空格</span></div>
+        <ul class="ticks">
+          <li>中文使用系统黑体：PingFang SC → HarmonyOS Sans SC → Noto Sans SC → Microsoft YaHei。不引入网络中文字体。</li>
+          <li>中文标题不加粗超过 600，不倾斜、不加字距装饰；需要语气时用字重与留白，不用花体。</li>
+          <li>中文引号用「」，书名与作品名用《》；英文与数字两侧由排版系统留出间距，不手动插入全角空格。</li>
+        </ul>
+      </div>
+
+      <div class="sub-head"><span class="mono">字阶 / SCALE</span><span class="mono dim">以视口宽度流体缩放 · 1.25 模数</span></div>
+      <div class="scale">
+        <div class="scale__row"><span class="mono">D—XL</span><span class="scale__spec">clamp(44px, 7.6vw, 124px) / 600 / 1.02</span><p class="scale__demo" style="font-size:clamp(34px,4.6vw,64px);font-weight:600;letter-spacing:-0.035em;line-height:1.02">在一条缝里，看见 <em class="serif" style="font-weight:400">another scale</em></p></div>
+        <div class="scale__row"><span class="mono">H—1</span><span class="scale__spec">clamp(30px, 4vw, 58px) / 600 / 1.08</span><p class="scale__demo" style="font-size:clamp(26px,2.8vw,40px);font-weight:600;letter-spacing:-0.02em">我们只做三件事，它们共用一条缝。</p></div>
+        <div class="scale__row"><span class="mono">H—2</span><span class="scale__spec">clamp(22px, 2.1vw, 30px) / 600 / 1.4</span><p class="scale__demo" style="font-size:clamp(20px,1.9vw,26px);font-weight:600">时间没有被记录，只是被摊开了。</p></div>
+        <div class="scale__row"><span class="mono">LEAD</span><span class="scale__spec">clamp(17px, 1.45vw, 21px) / 400 / 1.7</span><p class="scale__demo" style="font-size:17px;line-height:1.7;color:var(--fg2)">SlitArt 是一个以「缝」为方法的数字艺术品牌。</p></div>
+        <div class="scale__row"><span class="mono">BODY</span><span class="scale__spec">16px / 400 / 1.85</span><p class="scale__demo" style="font-size:15px;line-height:1.85;color:var(--fg2)">每一件作品都在浏览器里实时生成，没有服务器，没有秘密。</p></div>
+        <div class="scale__row"><span class="mono">LABEL</span><span class="scale__spec">11px / 500 / 0.16em / uppercase</span><p class="scale__demo mono" style="font-size:11px;letter-spacing:.16em">W—003 · BELONGING · 2026</p></div>
+      </div>
+    </section>
+
+    <!-- ============ 05 GRAPHIC ============ -->
+    <section class="sec" id="graphic">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>05</b><span>图形语言 / GRAPHIC LANGUAGE</span></div>
+        <h2>所有画面，都是<em>被一条缝取景</em>的。</h2>
+        <p class="sec__lead">标志是缝，作品是缝的输出，版式也由缝组织：版面被一条竖线切开，左右两边永远处在不同的尺度上——一边是整体，一边是切片；一边是纸，一边是光。</p>
+      </header>
+
+      <div class="rules3">
+        <div class="rule">
+          <div class="rule__n mono">A</div>
+          <h3>缝宽</h3>
+          <p>版面宽度的 <b>1/12</b> 为一格，缝宽取 1 格的整数倍。大图用 1 格，色块切片用 2 格，主视觉内的发光缝用 1 格。</p>
+        </div>
+        <div class="rule">
+          <div class="rule__n mono">B</div>
+          <h3>缝位</h3>
+          <p>缝永远落在 12 栏网格的栏线上，优先 <b>0.5</b>（正中）与 <b>0.333 / 0.667</b>。一屏只出现一条缝。</p>
+        </div>
+        <div class="rule">
+          <div class="rule__n mono">C</div>
+          <h3>缝内</h3>
+          <p>缝里只放「另一个尺度」的东西：一段实时画面、一条色散、一张被时间拉长的照片。缝内不放正文。</p>
+        </div>
+      </div>
+
+      <div class="demo-split">
+        <div class="demo-split__left">
+          <span class="mono dim">整体 / THE WHOLE</span>
+          <p>一张图、一段字、一个界面，先被完整地看见。</p>
+        </div>
+        <div class="demo-split__slit" aria-hidden="true"></div>
+        <div class="demo-split__right">
+          <span class="mono dim">切片 / THE SLIT</span>
+          <p>同一条缝里，是它在另一个刻度上的样子：光、色散、时间的条纹。</p>
+        </div>
+      </div>
+
+      <div class="grid2 gap-l gr-elems">
+        <div class="panel">
+          <div class="panel__k mono">扫描线 / SCAN LINE</div>
+          <div class="scanline">
+            <svg viewBox="0 0 520 120" preserveAspectRatio="none" aria-hidden="true">
+              <g stroke="currentColor" stroke-opacity=".12"><path d="M0 20H520M0 60H520M0 100H520"/></g>
+              <path d="M0 60 Q130 0 260 60 T520 60" stroke="url(#g-prism-h)" stroke-width="1.2" fill="none" opacity=".55"/>
+              <rect x="316" y="0" width="1" height="120" fill="#FF3B1F"/>
+              <rect x="311" y="55" width="11" height="11" fill="none" stroke="#FF3B1F"/>
+            </svg>
+            <div class="scanline__hud mono"><span>X <b>0.608</b></span><span>T <b>12.42s</b></span><span>SCAN <b>×1.00</b></span></div>
+          </div>
+          <p class="panel__p">一条 1px 的竖线加一组读数，是品牌最轻的图形资产。用于图片说明、图表定位、作品时间轴；读数永远用等宽体、全大写键名 + 数值。</p>
+        </div>
+        <div class="panel">
+          <div class="panel__k mono">编号与索引 / INDEXING</div>
+          <div class="idx-demo">
+            <div class="idx-line"><span class="idx-code">W—001</span><span>作品 Works · 三位数字，按发布时间递增</span></div>
+            <div class="idx-line"><span class="idx-code">T—02</span><span>主题 Theme · 时间 01 / 人群 02 / 归属 03</span></div>
+            <div class="idx-line"><span class="idx-code">P—03</span><span>命题 Proposition · 用于文章与演讲的段落编号</span></div>
+            <div class="idx-line"><span class="idx-code">Nº 050201</span><span>观众编号 · 在《十万人》等作品中代表「一个人」</span></div>
+          </div>
+          <p class="panel__p">编号用 JetBrains Mono 500，字母与数字之间是长破折号 <b>—</b>（U+2014），不加空格。编号出现时永远与对象同行或同块。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOTION ============ -->
+    <section class="sec" id="motion">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>06</b><span>动效 / MOTION</span></div>
+        <h2>开、扫、停：<em>三种动作</em>就够。</h2>
+        <p class="sec__lead">动效不是装饰，是让「缝」被看见的方式。规则很少，但要一致：内容从缝里打开，扫描线匀速通过，静止帧永远是完整构图。</p>
+      </header>
+      <div class="motion-grid">
+        <div class="mo">
+          <div class="mo__demo mo--open"><div class="mo__slit"></div><span class="mono">OPEN · 0.48s</span></div>
+          <h3>开 <em class="mono">OPEN</em></h3>
+          <p>内容从一条缝向两侧展开：<code>clip-path: inset(0 50%)</code> → <code>inset(0 0)</code>，0.48s，<code>cubic-bezier(.16,1,.3,1)</code>。用于标题入场、图片出现、卡片悬停。</p>
+        </div>
+        <div class="mo">
+          <div class="mo__demo mo--scan"><div class="mo__line"></div><span class="mono">SCAN · LINEAR</span></div>
+          <h3>扫 <em class="mono">SCAN</em></h3>
+          <p>扫描线永不缓动：<code>linear</code>，1.2–2.4s 匀速通过。它代表时间，时间不会减速。用于悬停封面、加载状态、转场。</p>
+        </div>
+        <div class="mo">
+          <div class="mo__demo mo--still"><div class="mo__frame"><span>静止帧 = 完整构图</span></div><span class="mono">STILL · 0ms</span></div>
+          <h3>停 <em class="mono">STILL</em></h3>
+          <p>任何作品的第一帧、以及 <code>prefers-reduced-motion</code> 下的唯一一帧，都必须是完整、可看的构图——动效是加法，不是前提。</p>
+        </div>
+      </div>
+      <div class="tokens-row">
+        <div><span class="mono">DURATION</span><p><code>160</code> 状态 &nbsp; <code>320</code> 交互 &nbsp; <code>480</code> 展开 &nbsp; <code>800</code> 叙事</p></div>
+        <div><span class="mono">EASING</span><p><code>--ease-out</code> cubic-bezier(.16,1,.3,1) 进入 · <code>--ease-io</code> (0.65,0,0.35,1) 状态 · <code>--ease-snap</code> (0.2,0.8,0,1) 反馈</p></div>
+        <div><span class="mono">NEVER</span><p>不做弹跳、不做视差滚动、不让扫描线缓动、不在自动播放中突然改变作品参数。</p></div>
+      </div>
+    </section>
+
+    <!-- ============ 07 APPLY ============ -->
+    <section class="sec" id="apply">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>07</b><span>应用 / APPLICATIONS</span></div>
+        <h2>从一张名片到一张<em>社交卡片</em>。</h2>
+        <p class="sec__lead">所有载体共用一个原则：大面积留墨或留纸，只留一条缝发光。信息按「编号 → 名称 → 一句话」的次序排布，不堆联系方式。</p>
+      </header>
+
+      <div class="apps">
+        <!-- business cards -->
+        <div class="app app--wide">
+          <div class="app__k mono">名片 / BUSINESS CARD · 90 × 54mm</div>
+          <div class="biz-row">
+            <div class="biz biz--front">
+              <div class="biz__slit"></div>
+              <div class="biz__logo">{{WM_LIGHT}}</div>
+              <span class="mono">SLITART — 数字艺术实践</span>
+            </div>
+            <div class="biz biz--back">
+              <div class="biz__name">SlitArt Studio</div>
+              <span class="mono">A SLIT INTO ANOTHER SCALE</span>
+              <div class="biz__foot mono"><span>slitart.github.io</span><span>W—2026</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- avatar -->
+        <div class="app">
+          <div class="app__k mono">头像与图标 / AVATAR · 96 / 48 / 24</div>
+          <div class="avatar-row">
+            <div class="mark-tile mark-tile--xl">{{MARK}}</div>
+            <div class="mark-tile mark-tile--m">{{MARK}}</div>
+            <div class="mark-tile mark-tile--s">{{MARK}}</div>
+          </div>
+          <p class="app__p">圆角 20/96 ≈ 21%。不换底色、不加外框、不放文字；在浅色与深色界面中都使用墨底版本。</p>
+        </div>
+        <!-- og card -->
+        <div class="app app--wide">
+          <div class="app__k mono">分享卡片 / SOCIAL CARD · 1200 × 630</div>
+          <div class="og">
+            <div class="og__glow"></div>
+            <div class="og__top mono"><span>W—003 / BELONGING</span><span>SLITART.GITHUB.IO</span></div>
+            <div class="og__mid">
+              <div class="og__slit" aria-hidden="true"></div>
+              <div>
+                <div class="og__title">入缝</div>
+                <div class="og__sub serif">Into the Slit</div>
+              </div>
+            </div>
+            <div class="og__foot mono"><span>一条缝，通往另一个尺度</span><span>2026</span></div>
+          </div>
+          <p class="app__p">左侧 38% 留给缝与光，右侧为编号、标题与英文名；网址固定出现在右上角。封面一律从站内实时作品截取。</p>
+        </div>
+        <!-- poster -->
+        <div class="app app--poster">
+          <div class="app__k mono">海报 / POSTER · A1</div>
+          <div class="poster">
+            <div class="poster__glow"></div>
+            <div class="poster__top mono">SLITART PRESENTS — 2026</div>
+            <div class="poster__slit" aria-hidden="true"></div>
+            <div class="poster__type">十万人</div>
+            <div class="poster__meta mono"><span>W—002</span><span>ONE HUNDRED THOUSAND</span></div>
+          </div>
+          <p class="app__p">大字号、一条缝、一行编号。标题可以出血，编号必须完整。</p>
+        </div>
+        <!-- web ui -->
+        <div class="app app--wide">
+          <div class="app__k mono">界面 / INTERFACE · 首屏骨架</div>
+          <div class="wire">
+            <div class="wire__bar"><span class="wire__logo">{{WM_LIGHT}}</span><span class="wire__nav mono">WORKS · ABOUT · BRAND · GITHUB</span></div>
+            <div class="wire__hero">
+              <div class="wire__arc"></div>
+              <div class="wire__slit" aria-hidden="true"></div>
+              <div class="wire__copy">
+                <span class="mono">W—001《一天》· 拖动画面 = 拉伸时间</span>
+                <div class="wire__h1">在一条缝里，看见 <em class="serif">another scale</em></div>
+              </div>
+              <div class="wire__hud mono"><span>T 05:33 · 缝位 0.500</span><span>跨度 1.00 天</span></div>
+            </div>
+          </div>
+          <p class="app__p">导航的当前项用信号红小方块 + 下划线标记；每屏只允许一个红色主按钮；首屏永远是「作品 + 一句主张 + 两个入口」。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 VOICE ============ -->
+    <section class="sec" id="voice">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>08</b><span>语气 / VOICE</span></div>
+        <h2>像说明一个<em>实验</em>，不像介绍一个品牌。</h2>
+        <p class="sec__lead">短句，具体，动词开头。先描述现象，再给一句判断。可以诗意，但每句诗都要站得住——它必须能被作品验证。</p>
+      </header>
+      <div class="voice-grid">
+        <div class="voice-col voice-col--do">
+          <div class="mono">这样写 / WRITE</div>
+          <ul>
+            <li>把一整天塞进一张图。</li>
+            <li>每个点都是一个人。</li>
+            <li>每融入一个，缝就亮一点。</li>
+            <li>时间没有被记录，只是被摊开了。</li>
+            <li>打开即是原件。</li>
+          </ul>
+        </div>
+        <div class="voice-col voice-col--dont">
+          <div class="mono">不这样写 / AVOID</div>
+          <ul>
+            <li>基于前沿生成式技术打造沉浸式体验。</li>
+            <li>赋能数字艺术新生态，重塑观展范式。</li>
+            <li>颠覆想象的元宇宙入口。</li>
+            <li>极致震撼、不容错过！</li>
+            <li>各种感叹号、堆叠形容词、空洞大词。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid3 gap-m voice-cards">
+        <div class="card"><div class="card__k mono">双语的次序 / BILINGUAL</div><p>中文是主语，英文是索引：中文写完整句子，英文只做编号、标签（全大写等宽）与英文名（衬线斜体）。同一页面里不重复翻译同一句话。</p></div>
+        <div class="card"><div class="card__k mono">第一人称 / PERSON</div><p>作品说明用「我们」（品牌）与「你」（来访者）。称观众为「来访者」，称数据为人：「每个点都是一个人」。</p></div>
+        <div class="card"><div class="card__k mono">常用词 / LEXICON</div><p>用：缝、缝宽、扫描、尺度、刻度、来访者、实时生成、融入。<br>不用：赋能、生态、沉浸式、元宇宙、颠覆、极致、黑科技。</p></div>
+      </div>
+    </section>
+
+    <!-- ============ 09 ASSETS ============ -->
+    <section class="sec" id="assets">
+      <header class="sec__head">
+        <div class="sec__idx mono"><b>09</b><span>资产与版本 / ASSETS</span></div>
+        <h2>文件、授权与<em>版本</em>。</h2>
+        <p class="sec__lead">所有资产都在开源仓库里，与网站同源：改数据、重跑脚本、即得新页面。标志与字体均可自由用于 SlitArt 相关的作品与传播；字体遵循各自的 SIL OFL 授权。</p>
+      </header>
+      <div class="asset-table">
+        <div class="at-head mono"><span>文件 / FILE</span><span>用途 / USE</span><span>格式 / FORMAT</span></div>
+        <div class="at-row"><code>assets/img/logo-wordmark-light.svg</code><span>主标志 · 墨底纸字</span><span class="mono">SVG 矢量</span></div>
+        <div class="at-row"><code>assets/img/logo-wordmark-dark.svg</code><span>主标志 · 纸底墨字</span><span class="mono">SVG 矢量</span></div>
+        <div class="at-row"><code>assets/img/slitart-mark.svg</code><span>符号 · 头像与图标</span><span class="mono">SVG 矢量</span></div>
+        <div class="at-row"><code>assets/img/favicon.svg</code><span>站点图标</span><span class="mono">SVG 矢量</span></div>
+        <div class="at-row"><code>assets/data/logo.json</code><span>字标路径 + 缝的位置数据</span><span class="mono">JSON</span></div>
+        <div class="at-row"><code>assets/css/slit.css</code><span>站点设计令牌与组件（:root 变量）</span><span class="mono">CSS</span></div>
+        <div class="at-row"><code>assets/fonts/*.woff2</code><span>Space Grotesk / JetBrains Mono / Instrument Serif</span><span class="mono">WOFF2 · SIL OFL</span></div>
+        <div class="at-row"><code>brand.html</code><span>本规范页面</span><span class="mono">HTML</span></div>
+      </div>
+      <div class="grid2 gap-l ver-log">
+        <div class="panel">
+          <div class="panel__k mono">版本记录 / CHANGELOG</div>
+          <ul class="log">
+            <li><span class="mono">V1.0</span><p>2026.12 — 初版。确立「缝」为唯一核心符号；确立墨 / 纸 / 信号红三色与色散光规则；确立三款开源字体与动效三原则；发布站点与四件开馆习作。</p></li>
+          </ul>
+          <p class="panel__p">主标志与核心色不随版本改变。新增的永远是应用方式，而不是新的符号。</p>
+        </div>
+        <div class="panel">
+          <div class="panel__k mono">联系 / CONTACT</div>
+          <p class="panel__p" style="margin-top:0">规范由 SlitArt 维护。使用疑问、合作授权、发现误用，欢迎在 GitHub 提 Issue。</p>
+          <p style="margin-top:18px"><a class="btn" href="https://github.com/slitart" target="_blank" rel="noopener">GITHUB / SLITART <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+      <footer class="doc__foot mono">
+        <span>SLITART VISUAL IDENTITY V1.0</span>
+        <span>© 2026 SLITART</span>
+        <a href="index.html">返回网站 ↗</a>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('viTheme'), lbl = document.getElementById('viThemeLabel');
+  if (!btn) return;
+  function sync(){ lbl.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? 'PAPER' : 'INK'; }
+  sync();
+  btn.addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('slitart-vi-theme', next); } catch(e){}
+    sync();
+  });
+  // highlight current section in rail
+  var links = [].slice.call(document.querySelectorAll('.rail__nav a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting) return;
+        links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    secs.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
