@@ -15,6 +15,7 @@ SlitArt 官方站点与作品集 —— 纯静态、零依赖、打开即是原�
 ├── about.html                 关于 / 方法 / 四条原则
 ├── brand.html                 品牌视觉识别规范 VI v1.0
 ├── 404.html
+├── sitemap.xml / robots.txt    搜索引擎索引
 ├── assets/
 │   ├── css/slit.css           站点设计令牌与组件（改主题色从这里开始）
 │   ├── css/brand.css          VI 页面专用样式

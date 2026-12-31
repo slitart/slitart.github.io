@@ -746,6 +746,17 @@ def build_brand():
            .replace("{{MARK}}", svg_mark()))
     (ROOT / "brand.html").write_text(out, encoding="utf-8")
 
+
+def build_seo():
+    urls = [("", "1.0"), ("works.html", "0.9"), ("about.html", "0.7"), ("brand.html", "0.7")]
+    urls += [(f'works/{w["slug"]}.html', "0.8") for w in WORKS]
+    items = "\n".join(f"  <url><loc>{SITE}/{u}</loc><changefreq>monthly</changefreq><priority>{p}</priority></url>" for u, p in urls)
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + items + "\n</urlset>\n",
+        encoding="utf-8",
+    )
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
+
 def main():
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
     build_index()
@@ -755,7 +766,8 @@ def main():
     build_about()
     build_404()
     build_brand()
-    print("built:", ["index.html", "works.html", "about.html", "404.html"] + [f'works/{w["slug"]}.html' for w in WORKS] + ["brand.html"])
+    build_seo()
+    print("built:", ["index.html", "works.html", "about.html", "404.html"] + [f'works/{w["slug"]}.html' for w in WORKS] + ["brand.html", "sitemap.xml", "robots.txt"])
 
 
 if __name__ == "__main__":
